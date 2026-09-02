@@ -21,4 +21,8 @@ A collection of fourteen Jupyter notebooks covering exploratory analysis, visual
 | `Time Series Analysis.ipynb` | Time-series visualization | See notebook cells |
 | `Twitter Sentiment Analysis.ipynb` | Tweet classification and sentiment | Remote `twitter.csv` source |
 
+## Getting started
+
+See the [local setup guide](docs/getting-started.md) for a notebook environment, package installation, and instructions for placing local data files beside the notebooks that use them.
+
 The notebooks are examples and learning materials, not production pipelines or sources of financial, health, or policy advice.
