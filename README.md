@@ -25,4 +25,6 @@ A collection of fourteen Jupyter notebooks covering exploratory analysis, visual
 
 See the [local setup guide](docs/getting-started.md) for a notebook environment, package installation, and instructions for placing local data files beside the notebooks that use them.
 
+The [dataset notes](docs/datasets.md) record the literal file names and remote sources referenced by the notebook code.
+
 The notebooks are examples and learning materials, not production pipelines or sources of financial, health, or policy advice.
