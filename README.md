@@ -1,6 +1,6 @@
 # Data Analysis Projects
 
-A collection of fourteen Jupyter notebooks covering exploratory analysis, visualization, time series, sentiment analysis, and introductory classification. Each notebook is intentionally independent so it can be opened and explored on its own.
+These 14 notebooks run independently. For a comparison of how people talk about products, start with the Amazon Alexa and Google Play Store review notebooks.
 
 ## Notebook index
 
