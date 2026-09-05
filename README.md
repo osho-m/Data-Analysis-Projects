@@ -26,5 +26,6 @@ A collection of fourteen Jupyter notebooks covering exploratory analysis, visual
 - [Local setup](docs/getting-started.md): install a notebook environment and run a notebook.
 - [Dataset notes](docs/datasets.md): literal file names and remote sources referenced by the code.
 - [Notebook guide](docs/notebook-guide.md): choose an example by learning goal and run it in a repeatable order.
+- [Reproducibility notes](docs/reproducibility.md): capture the local inputs and environment behind a notebook run.
 
 The notebooks are examples and learning materials, not production pipelines or sources of financial, health, or policy advice.

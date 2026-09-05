@@ -1,0 +1,25 @@
+# Reproducibility notes
+
+These notebooks are learning examples that depend on a mixture of local CSV files, public URLs, and packages installed in the active Python environment. A result is only reproducible when those inputs are recorded alongside it.
+
+## Before running
+
+- Start from a fresh kernel so variables from an earlier experiment do not affect the result.
+- Record the notebook name and the local dataset file used. The required file names are listed in [dataset notes](datasets.md).
+- For a URL-based input, record the download date and the URL. Remote content can change or become unavailable.
+- Capture the Python and package versions used for the session:
+
+  ```bash
+  python --version
+  python -m pip freeze
+  ```
+
+## While exploring
+
+- Keep experiments that alter data cleaning, feature selection, or model settings in a copy of the original notebook.
+- Preserve source data separately from notebook outputs. Only add a dataset to version control when its license and any privacy obligations allow it.
+- When a notebook uses an external corpus such as NLTK VADER or stop words, record the resource name and download date as well as the Python packages.
+
+## Sharing results
+
+When sharing a chart, metric, or notebook export, identify the data source and the execution date. The examples use small, exploratory workflows; changing the source data, dependency version, or preprocessing can change the output.
