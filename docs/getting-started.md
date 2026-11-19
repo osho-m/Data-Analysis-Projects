@@ -10,14 +10,21 @@ Use a recent Python installation and a virtual environment:
 python -m venv .venv
 ```
 
-Activate it with `source .venv/bin/activate` on macOS/Linux or `.venv\\Scripts\\Activate.ps1` in PowerShell.
+Activate it with `source .venv/bin/activate` on macOS/Linux or `.\.venv\Scripts\Activate.ps1` in PowerShell.
 
 ## 2. Install the notebook tools
 
-The imports currently used across the notebooks are covered by the following install command:
+For a first run without a CSV, install JupyterLab and NLTK, then open [Sentiment Analysis](../Sentiment%20Analysis.ipynb).
 
 ```bash
-python -m pip install jupyterlab pandas numpy matplotlib seaborn plotly scikit-learn nltk textblob wordcloud
+python -m pip install jupyterlab nltk
+python -m nltk.downloader vader_lexicon
+```
+
+For the rest of the collection, add the plotting and analysis packages. [Time Series Analysis](../Time%20Series%20Analysis.ipynb) also needs `yfinance` to fetch Apple prices.
+
+```bash
+python -m pip install pandas numpy matplotlib seaborn plotly scikit-learn textblob wordcloud yfinance
 ```
 
 Some sentiment notebooks use NLTK's VADER lexicon and stop-word corpus. If NLTK prompts for a missing resource, run:
