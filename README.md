@@ -2,6 +2,8 @@
 
 These 14 notebooks run independently. For a comparison of how people talk about products, start with the Amazon Alexa and Google Play Store review notebooks.
 
+![Workflow: Open the Alexa reviews notebook. Explore review text and sentiment. Inspect patterns across the reviews](demo-workflow.gif)
+
 ## Notebook index
 
 | Notebook | Focus | Expected input where declared in the notebook |
