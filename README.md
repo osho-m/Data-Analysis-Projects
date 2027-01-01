@@ -2,7 +2,7 @@
 
 These 14 notebooks run independently. For a comparison of how people talk about products, start with the Amazon Alexa and Google Play Store review notebooks.
 
-![Workflow: Open the Alexa reviews notebook. Explore review text and sentiment. Inspect patterns across the reviews](demo-workflow.gif)
+![Demo: Smartwatch data: calories against steps; Share of active minutes; Calories burned by day. Sources: Saved notebook output.](demo-workflow.gif)
 
 ## Notebook index
 
